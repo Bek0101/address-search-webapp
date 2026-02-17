@@ -1,0 +1,103 @@
+.search-form {
+  background: linear-gradient(135deg, #f5f7fa 0%, #ffffff 100%);
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.search-section {
+  margin-bottom: 25px;
+}
+
+.search-section:last-of-type {
+  margin-bottom: 0;
+}
+
+.input-label {
+  display: block;
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  color: #0066cc;
+}
+
+.input-hint {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 12px;
+  font-style: italic;
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px 40px 12px 15px;
+  font-size: 1rem;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #0066cc;
+  box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.1);
+  background-color: #fafbff;
+}
+
+.clear-button {
+  position: absolute;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #999;
+  transition: color 0.2s ease;
+  padding: 0 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.clear-button:hover {
+  color: #666;
+}
+
+.input-status {
+  font-size: 0.85rem;
+  color: #0066cc;
+  margin-top: 8px;
+  font-weight: 500;
+}
+
+.divider {
+  text-align: center;
+  margin: 25px 0;
+  color: #999;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .search-form {
+    padding: 20px;
+  }
+
+  .input-label {
+    font-size: 1rem;
+  }
+
+  .search-input {
+    padding: 12px 40px 12px 12px;
+    font-size: 16px; /* Prevents zoom on iOS */
+  }
+}
